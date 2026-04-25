@@ -1,0 +1,21 @@
+{
+  "tasksScreen": {
+    "title": "SANCTUARY",
+    "greeting": "Good morning",
+    "remainingTasks": "{} REMAINING TASKS",
+    "addTaskHint": "Add a new task...",
+    "footerQuote": "TRUE QUIET IS NOT THE ABSENCE OF SOUND, BUT THE PRESENCE OF FOCUS.",
+    "bottomNav": {
+      "tasks": "Tasks",
+      "focus": "Focus",
+      "settings": "Settings"
+    },
+    "defaultTasks": {
+      "task1": "Finalize architectural sketches for the gallery project",
+      "task2": "Order premium linen paper for the portfolio presentation",
+      "task3": "Schedule studio clean-up and reorganization",
+      "task4": "Review the latest typography specimens",
+      "task5": "Deep focus session: Narrative structure"
+    }
+  }
+}
